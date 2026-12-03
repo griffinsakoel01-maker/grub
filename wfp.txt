@@ -1,0 +1,14 @@
+Downloading https://data.humdata.org/dataset/e0d3fba6-f9a2-45d7-b949-140c455197ff/resource/517ee1bf-2437-4f8c-aa1b-cb9925b9d437/download/wfp_food_prices_ken.csv
+  ✓ milk (cow, pasteurized): KSh 65 per 500 ml packet → milk (40 markets, 2026-06-15)
+  ✓ wheat flour: KSh 204 per 2 kg packet → wheat_flour (49 markets, 2026-06-15)
+  ✓ sugar: KSh 155 per 1 kg → sugar (47 markets, 2026-06-15)
+  ✓ kale: KSh 23 per 1 bunch → sukuma (32 markets, 2026-06-15)
+  ✓ maize flour (white): KSh 182 per 2 kg packet → maize_flour (47 markets, 2026-06-15)
+  ✓ rice (aromatic): KSh 125 per 1 kg packet → rice_white (49 markets, 2026-06-15)
+  ✓ salt: KSh 37.5 per 500 g packet → salt (46 markets, 2026-06-15)
+  ✓ oil (vegetable, fortified): KSh 308 per 1 litre → cooking_oil (44 markets, 2026-06-15)
+  ✓ beans: KSh 145 per 1 kg → beans (48 markets, 2026-06-15)
+
+Not used: maize (white) (too few recent markets), beans (dry) (too few recent markets), bread, oil (vegetable) (too few recent markets), fuel (diesel), fuel (kerosene), fuel (petrol-gasoline), maize (too few recent markets), maize flour (too few recent markets), potatoes (irish) (too few recent markets), rice (too few recent markets), sorghum, meat (beef) (too few recent markets), meat (goat), cooking fat, bananas (too few recent markets), onions (red) (too few recent markets), tomatoes (too few recent markets), cowpeas (dry), spinach, maize (white, dry), pigeon peas (dry), milk (uht) (too few recent markets), cabbage (too few recent markets), milk (camel, fresh) (too few recent markets), milk (cow, fresh) (too few recent markets), meat (camel)
+
+Done: 9 market prices saved.
